@@ -1,0 +1,48 @@
+{
+  "name": "opendive",
+  "version": "0.1.0",
+  "description": "MIT-licensed, model-agnostic (BYOK), cross-platform open-source screen-guidance and control agent for Android and Desktop.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Azhar Hashmi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tanveerhashmi947-cmyk/opendive.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "opendive": "./dist/src/cli.js"
+  },
+  "exports": {
+    ".": "./dist/src/core/agent.js",
+    "./types": "./dist/src/types.js",
+    "./safety": "./dist/src/core/safety.js"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "npm run build && node --test dist/tests/*.test.js"
+  },
+  "keywords": [
+    "ai-agent",
+    "computer-use",
+    "android",
+    "adb",
+    "desktop-automation",
+    "byok",
+    "skydive-alternative",
+    "vision-agent",
+    "typescript"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
